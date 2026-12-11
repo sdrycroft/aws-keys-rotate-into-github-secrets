@@ -552,16 +552,16 @@
         },
         {
             "name": "paragonie/sodium_compat",
-            "version": "v2.6.1",
+            "version": "v2.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/paragonie/sodium_compat.git",
-                "reference": "ad6a71286e641f051f835fa187caee2b8d6ceca3"
+                "reference": "251e27b419af5440cfc265f0c04906cc54dd7f19"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/paragonie/sodium_compat/zipball/ad6a71286e641f051f835fa187caee2b8d6ceca3",
-                "reference": "ad6a71286e641f051f835fa187caee2b8d6ceca3",
+                "url": "https://api.github.com/repos/paragonie/sodium_compat/zipball/251e27b419af5440cfc265f0c04906cc54dd7f19",
+                "reference": "251e27b419af5440cfc265f0c04906cc54dd7f19",
                 "shasum": ""
             },
             "require": {
@@ -642,9 +642,9 @@
             ],
             "support": {
                 "issues": "https://github.com/paragonie/sodium_compat/issues",
-                "source": "https://github.com/paragonie/sodium_compat/tree/v2.6.1"
+                "source": "https://github.com/paragonie/sodium_compat/tree/v2.6.2"
             },
-            "time": "2026-12-04T15:27:20+00:00"
+            "time": "2026-12-08T01:25:41+00:00"
         },
         {
             "name": "psr/http-client",
